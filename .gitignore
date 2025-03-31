@@ -1,0 +1,4 @@
+*.DS_Store
+*.zip
+mozilla_dataset/
+mozilla_dataset_processed/
