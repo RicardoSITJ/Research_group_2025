@@ -4,3 +4,4 @@ mozilla_dataset/
 mozilla_dataset_processed/
 *.pth
 *.csv
+*.parquet
